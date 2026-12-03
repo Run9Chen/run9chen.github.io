@@ -1,19 +1,12 @@
 ---
 permalink: /
 title: ""
-excerpt: ""
+excerpt: "Runjiu Chen studies the genetics of body size and the use of plasma proteins to predict stroke at the Johns Hopkins Bloomberg School of Public Health."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
-
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <div class="mobile-hero">
   <div class="mobile-hero__image">
@@ -23,20 +16,20 @@ redirect_from:
   <div class="mobile-hero__name">Runjiu Chen</div>
 
   <div class="mobile-hero__meta">
-    <div>ScM Student</div>
+    <div>ScM Student in Epidemiology</div>
     <div>Johns Hopkins</div>
     <div>Bloomberg School of Public Health</div>
     <div>Baltimore, MD</div>
   </div>
 
   <div class="mobile-hero__links">
-    <a href="mailto:rchen137@jh.edu" aria-label="Email">
+    <a href="mailto:{{ site.author.email }}" aria-label="Email">
       <i class="fas fa-envelope"></i>
     </a>
-    <a href="https://github.com/run9chen" target="_blank" aria-label="GitHub">
+    <a href="https://github.com/{{ site.author.github }}" target="_blank" aria-label="GitHub">
       <i class="fab fa-github"></i>
     </a>
-    <a href="https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID" target="_blank" aria-label="Google Scholar">
+    <a href="{{ site.author.googlescholar | escape }}" target="_blank" aria-label="Google Scholar">
       <i class="fas fa-graduation-cap"></i>
     </a>
   </div>
@@ -44,65 +37,96 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I’m Runjiu Chen, an ScM student in Epidemiology (Genetic track) at the Johns Hopkins Bloomberg School of Public Health. My research sits at the intersection of genetic epidemiology, machine learning, and computational genomics, with a focus on building interpretable models for complex biological and clinical data.
+I’m Runjiu Chen, a master’s student in the Genetic Epidemiology track at the Johns Hopkins Bloomberg School of Public Health. I study how genetic associations with body size differ across traits and between women and men, and whether measuring proteins in blood can improve estimates of a person’s risk of stroke.
 
-I have worked on spatiotemporal modeling of brain transcriptomic heterogeneity in development and Alzheimer’s disease, including the design of a two-stage framework that integrates spatiotemporal weighting and multi-step decision-tree modeling. I also study single-cell dynamics, applying RNA velocity and multi-omics integration to reconstruct lineage trajectories and infer cell fate transitions. In parallel, I develop clinical risk prediction models (e.g., depression risk in type 2 diabetes) using a combination of structural equation modeling and machine learning.
+At Johns Hopkins, I work with Dr. Debashree Ray on the genetics of body mass index and fat distribution. In the Chatterjee Lab, I work with Drs. Nilanjan Chatterjee and Michelle Johansen to evaluate what plasma proteins add to clinical measures when predicting stroke over ten years.
 
-Previously, I received a B.S. in Statistics from Hunan University and completed a statistics program at UC Berkeley. I’m broadly interested in principled methods that translate high-dimensional omics and neuro/clinical signals into actionable insights—especially when interpretability and robustness matter.
+I earned my B.S. in Statistics at Hunan University and studied statistics and computer science through the Berkeley International Student Program. My earlier work on brain gene expression and single-cell trajectories sparked my interest in using statistical methods to interpret molecular data.
 
 <span class='anchor' id='publications'></span>
-# 📝 Publications 
+# 📝 Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Briefings in Bioinformatics 2024</div><img src='images/sample.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Briefings in Bioinformatics 2024</div><img src='images/sample.jpg' alt="STW-MD weights gene expression by brain region and stage before applying multistep decision trees." width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[STW-MD: a novel spatio-temporal weighting and multi-step decision tree method for considering spatial heterogeneity in brain gene expression data](https://academic.oup.com/bib/article/25/2/bbae051/7611940)
+[STW-MD: a novel spatio-temporal weighting and multi-step decision tree method for considering spatial heterogeneity in brain gene expression data](https://doi.org/10.1093/bib/bbae051)
 
-Shanjun Mao , Xiao Huang , Runjiu Chen , Chenyang Zhang , Yizhu Diao , Zongjin Li , Qingzhe Wang , Shan Tang , Shuixia Guo
+Shanjun Mao, Xiao Huang, **Runjiu Chen**, Chenyang Zhang, Yizhu Diao, Zongjin Li, Qingzhe Wang, Shan Tang, Shuixia Guo. *Briefings in Bioinformatics* 25(2), bbae051 (2024).
 
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Spatiotemporal ML for Brain Transcriptomics 
+The method combines information across brain regions and developmental stages to identify region- and stage-specific gene expression patterns.
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/38385881/)
+
 </div>
 </div>
 
-- [Cell Lineage Tracing: methods, applications, and challenges](https://github.com), Shanjun Mao, Chenyang Zhang, Runjiu Chen, Shan Tang, Xiaodan Fan, Jie Hu **Quantitative Biology 2025**
+- [Cell lineage tracing: Methods, applications, and challenges](https://doi.org/10.1002/qub2.70006). Shanjun Mao, Chenyang Zhang, **Runjiu Chen**, Shan Tang, Xiaodan Fan, Jie Hu. *Quantitative Biology* 13(4), e70006 (2025). Review.
+
+## Conference Presentation
+
+- **Runjiu Chen** (2026). *Genetic associations with body size and fat distribution in adults: shared patterns across traits and differences in adults aged 50 years or younger.* Johns Hopkins University Genetics Research Day.
+
+## Undergraduate Thesis
+
+- **Runjiu Chen** (2025). *LASSO-augmented SEM-random forest modeling for interpretable depression risk stratification in patients with type 2 diabetes.* Hunan University.
 
 <span class='anchor' id='research-experience'></span>
 # 🔬 Research Experience
 
-**Deep Tensor Factorization for Differential Epigenomic Pattern Detection** (Jan 2026 – Now)  
-*Supervised by Weiqiang Zhou, Bloomberg School of Public Health, JHU, Baltimore, MD, USA*  
-Reproduced and extended HiPlex analysis pipelines for combinatorial chromatin profiling data. Implemented differential epigenomic pattern detection methods, including deep tensor factorization and dPCA, to identify region-level epigenomic changes between control and treatment conditions.
+**Plasma proteins and ten-year stroke risk** (Apr 2026 – present)<br>
+*Research Assistant, Chatterjee Lab, Johns Hopkins University · Nilanjan Chatterjee and Michelle Johansen*<br>
+I use clinical measures and 4,955 plasma protein assays from 9,590 participants in the Atherosclerosis Risk in Communities (ARIC) study to investigate who is at higher risk of stroke. I compared ten-year stroke risk across groups with different protein profiles and evaluated whether a continuous protein score improved prediction beyond clinical factors.
 
-**Shared Genetic Architecture and Causal Inference in T2D and CAD/MI** (Sep 2025 – Now)  
-*Supervised by Debashree Ray, Bloomberg School of Public Health, JHU, Baltimore, MD, USA*  
-Investigating shared genetic architecture and potential causal directions between type 2 diabetes and CAD/MI using publicly available GWAS summary statistics. Performed analyses including LDSC, Mendelian randomization, and follow-up colocalization to evaluate genetic correlation, shared liability, and putative causal effects.
+**Genetic associations with body size and fat distribution**<br>
+*Johns Hopkins Bloomberg School of Public Health · Debashree Ray*<br>
+I analyzed sex-stratified genome-wide association studies of body mass index and BMI-adjusted waist-to-hip ratio in European-ancestry adults aged 50 or younger. I used ASSET to identify associations across traits, colocalization to assess whether traits shared a genetic signal, and formal tests to compare effects between sexes. Earlier work with Dr. Ray examined genetic overlap between type 2 diabetes and coronary artery disease or myocardial infarction.
 
-**Machine Learning for Omics: Single-Cell, Multi-Omics, and Clinical Prediction** (May 2022 – May 2025)  
-*Supervised by Shanjun Mao, School of Finance and Statistics, HNU, Hunan, China*  
-- **Spatiotemporal ML for Brain Transcriptomics (STW-MD, *Briefings in Bioinformatics*)** – Developed a two-stage machine learning framework for modeling spatiotemporal heterogeneity in brain gene expression across development and Alzheimer’s disease (AD). Implemented spatiotemporal weighting to capture dependencies across developmental stages and brain regions, and integrated multi-step decision-tree modeling to improve gene-class identification and characterize associations with developmental trajectories and AD progression. Analyzed 18,431 genes across 19 brain regions; implemented a weighted Limma model to identify stage-specific biomarkers. The proposed approach enhanced sensitivity to region-specific signals and improved interpretability in heterogeneous brain transcriptomic profiles.  
-- **Single-cell Lineage Inference (RNA velocity, *Quantitative Biology*)** – Applied RNA velocity to infer directional dynamics of single-cell transcriptomes and reconstruct cellular lineage trajectories and fate decisions. Conducted high-dimensional preprocessing, parameter tuning, and multi-omics integration to refine the biological resolution of cell state transitions. *Impact:* Improved lineage resolution and biological interpretability, supporting more reliable identification of cell fate transitions.  
-- **Depression Risk Prediction in T2DM (SEM + ML)** – Built a depression risk prediction pipeline for T2DM patients using SEM-derived latent constructs and machine learning classifiers (e.g., logistic regression, random forest). Improved risk stratification performance and supported earlier identification of high-risk patients with T2DM-related depression via LASSO feature selection and multi-class evaluation.
+**Detecting changes in chromatin profiles** (Jan – Sep 2026)<br>
+*Research Assistant, Ji Lab, Johns Hopkins Bloomberg School of Public Health · Weiqiang Zhou*<br>
+I modeled Hi-Plex CUT&Tag measurements of 501 pairs of chromatin regulatory factors across roughly 3.86 million genomic regions. I compared a neural tensor factorization model with differential principal component analysis to identify regions whose chromatin profiles changed with treatment.
 
-**Advancements in Brain-Computer Interface Technologies: Bridging Human Cognition and Artificial Intelligence** (Jan 2024 – Jul 2024)  
-*Supervised by Lexin Li, School of Public Health, UC Berkeley, Berkeley, CA, USA*  
-Applied advanced deep learning techniques for EEG-to-text decoding and sentiment classification. Key methods include pre-trained large language models (e.g., BART) for open-vocabulary decoding and zero-shot sentiment classification, enabling emotion and text generation directly from EEG signals.
+**Transcriptomics, cell lineages, and clinical prediction** (Jan 2022 – Jul 2025)<br>
+*Student Researcher, Hunan University · Shanjun Mao*<br>
+For the STW-MD study, I analyzed expression data for 18,431 genes across 19 brain regions to investigate how gene expression varies across regions and stages of development and Alzheimer’s disease. I also used RNA velocity to study cell-state transitions and contributed to a review of lineage-tracing methods. My undergraduate thesis combined structural equation modeling and random forests to study depression risk in people with type 2 diabetes.
+
+**Decoding text and sentiment from EEG** (Jan – Jul 2024)<br>
+*Student Researcher, University of California, Berkeley · Lexin Li*<br>
+I compared convolutional, recurrent, and transformer models for decoding language from EEG recordings. I used BART for open-vocabulary text generation and evaluated zero-shot sentiment classification.
+
+<span class='anchor' id='teaching'></span>
+# 📚 Teaching Experience
+
+- *Nov – Dec 2026* · Teaching Assistant, **Epidemiologic Methods 2** (340.752), Johns Hopkins Bloomberg School of Public Health.
+- *Sep – Nov 2026* · Teaching Assistant, **Epidemiologic Inference in Public Health I** (340.721), Johns Hopkins Bloomberg School of Public Health.
+- *Jun – Sep 2023* · Teaching Assistant, **Methods of Statistics**, Hunan University.
 
 <span class='anchor' id='honors-and-awards'></span>
 # 🎖 Honors and Awards
-- *2024.10* Undergraduate Overseas (or International) Special Scholarship, (Only 15 Person in HNU Per Year) 
-- *2021.09* MI Social Endowment Scholarship, (Only 50 Person in HNU Per Year)
+
+- *Oct 2024* · Undergraduate International Special Scholarship, Hunan University (top 0.5%).
+- *Sep 2023* · Second Prize, Hunan Division, Chinese Mathematics Competitions for College Students.
+- *Sep 2023* · School First Class Scholarship, Hunan University (top 3%).
+- *Feb 2023* · Meritorious, American College Mathematical Modeling Contest.
+- *Oct 2022* · National Third Prize, Contemporary Undergraduate Mathematical Contest in Modeling.
+- *Sep 2022* · National Scholarship, Ministry of Education of China (top 1.5%).
+- *Sep 2021* · MI Social Endowment Scholarship, Hunan University.
 
 <span class='anchor' id='education'></span>
-# 📖 Educations
-- *2019.06 - 2022.04 (now)*, Johns Hopkins Univeristy, Bloomberg School of Public Health, Epidemiology
-- *2021.09 - 2025.06*, Hunan University, School of Finance and Statistics, Statistics
-- *2024.01 - 2024.08*, University of California, Berkeley, School of Finance and Statistics, Statistics
+# 📖 Education
+
+- **Johns Hopkins University**, Bloomberg School of Public Health · ScM in Epidemiology, Genetic Epidemiology track. Aug 2025 – Jul 2027 (expected).
+- **Hunan University**, School of Finance and Statistics · B.S. in Statistics. Sep 2021 – Jul 2025.
+- **University of California, Berkeley** · Berkeley International Student Program in Statistics and Computer Science. Jan – Jul 2024.
 
 <span class='anchor' id='skills'></span>
 # 💬 Skills
-- *Computing*, Pytorch, Python, R , C++, Java, PowerBI, Stata, MS Office, Matlab
+
+- **Programming:** R, Python, C++, SQL, Linux/Unix.
+- **Statistical computing:** Convex optimization, numerical linear algebra, gradient-based optimization, coordinate descent, Monte Carlo simulation, bootstrap, regularization, and high-dimensional statistical modeling.
+- **Machine learning:** PyTorch, TensorFlow/Keras, scikit-learn, neural networks, and representation learning.
 
 <span class='anchor' id='internships'></span>
 # 💻 Internships
-- *2026.02 - 2026.05*, Sandalwood advisors, China.
+
+**Data Analyst Intern, Sandalwood Advisors** (Feb – May 2025)<br>
+I used Python and MySQL to clean and transform business data and maintained the workflows that supplied data for analysis and reporting.

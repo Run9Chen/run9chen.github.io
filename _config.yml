@@ -7,8 +7,8 @@
 
 # Site Settings
 title                    : "Runjiu Chen"
-description              : "Interested in statistical modeling and computational approaches for genetic epidemiology, single-cell genomics, and multi-omics of diseases."
-repository               : "Run9Chen.github.io"
+description              : "Genetic epidemiology, proteomics, and statistical methods for studying body composition and stroke risk."
+repository               : "Run9Chen/run9chen.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -23,12 +23,12 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Runjiu Chen"
   avatar           : "ava.jpg"
-  bio              : "ScM Student<br>Johns Hopkins<br>Bloomberg School of Public Health"
-  location         : "Baltimore MD"
+  bio              : "ScM Student in Epidemiology<br>Johns Hopkins<br>Bloomberg School of Public Health"
+  location         : "Baltimore, MD"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=k0vohMUAAAAJ&hl=en"
-  email            : "rchen137@jh.edu"
+  email            : "run9chen@gmail.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
