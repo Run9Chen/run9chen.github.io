@@ -20,7 +20,7 @@ redirect_from:
     </div>
   </div>
   <aside class="profile-note" aria-label="Affiliation">
-    <img class="portrait" src="{{ '/images/runjiu-chen.jpg' | relative_url }}" alt="Runjiu Chen" width="560" height="560" fetchpriority="high">
+    <img class="portrait" src="{{ '/images/bloomberg-magnolias.jpg' | relative_url }}" alt="White magnolia blossoms in front of the Bloomberg School of Public Health" width="533" height="560" fetchpriority="high">
     <p>Johns Hopkins Bloomberg<br> School of Public Health<span>{{ site.author.location }}</span></p>
   </aside>
 </section>
