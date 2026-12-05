@@ -21,7 +21,7 @@ redirect_from:
   </div>
   <aside class="profile-note" aria-label="Affiliation">
     <img class="portrait" src="{{ '/images/bloomberg-magnolias.jpg' | relative_url }}" alt="White magnolia blossoms in front of the Bloomberg School of Public Health" width="533" height="560" fetchpriority="high">
-    <p>Johns Hopkins Bloomberg<br> School of Public Health<span>{{ site.author.location }}</span></p>
+    <p>Johns Hopkins Bloomberg<br> School of Public Health (BSPH)<span>{{ site.author.location }}</span></p>
   </aside>
 </section>
 
@@ -31,14 +31,16 @@ redirect_from:
   <article class="study">
     <h3 class="study-title">{{ project.title | escape }}</h3>
     <div class="study-note">
-      {% if project.image %}
-      <img src="{{ '/images/' | append: project.image | relative_url }}" alt="{{ project.alt | escape }}" width="720" height="420">
-      {% endif %}
-      <div class="study-credit">
-        {% if project.dates %}<p class="record-label">{{ project.dates | escape }}</p>{% endif %}
-        <p>{{ project.supervisor | escape }}</p>
-        <p>{{ project.location | escape }}</p>
-      </div>
+      {% if project.dates %}<p class="record-label">{{ project.dates | escape }}</p>{% endif %}
+      <p>Supervised by</p>
+      <ul class="supervisors">
+        {% for supervisor in project.supervisors %}
+        <li>
+          <em>{{ supervisor.name | escape }}</em>
+          <span>{{ supervisor.affiliation | escape }}</span>
+        </li>
+        {% endfor %}
+      </ul>
     </div>
     <ul class="project-points">
       {% for point in project.points %}

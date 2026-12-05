@@ -1,25 +1,26 @@
 - title: "Shared and Distinct Genetic Associations with Body Size and Fat Distribution Across Sex and Age Groups"
-  supervisor: "Supervised by Dr. Debashree Ray, Bloomberg School of Public Health, JHU"
-  location: "Baltimore, MD, USA"
-  image: research-adiposity.png
-  alt: "A chromosome linked to BMI and BMI-adjusted waist-to-hip ratio."
+  supervisors:
+    - name: Dr. Debashree Ray
+      affiliation: BSPH, JHU
   points:
     - "Applied ASSET to sex-stratified GWAS of BMI and BMI-adjusted waist-to-hip ratio in European-ancestry adults aged ≤50 years. Identified 33 genome-wide significant loci; including 10 lead variants did not reach genome-wide significance in any single-trait GWAS."
     - "Found evidence of colocalization at eight loci using HyPrColoc. Using Z-test, identified a sex difference in the BMI association at 1q24.2 (rs16863031; BH-adjusted q = 0.044)."
 
 - title: "Proteomics Clustering and Prediction Model Prospective for Incident Stroke and Cerebrovascular Disease"
-  supervisor: "Supervised by Dr. Nilanjan Chatterjee, BSPH JHU; Dr. Michelle Johansen, SOM, JHU"
-  location: "Baltimore, MD, USA"
-  image: research-proteomics.png
-  alt: "Diagram of protein assays and a ten-year follow-up period."
+  supervisors:
+    - name: Dr. Nilanjan Chatterjee
+      affiliation: BSPH, JHU
+    - name: Dr. Michelle Johansen
+      affiliation: SOM, JHU
   points:
     - "Integrate baseline clinical and psychosocial measures with 4,955 plasma protein assays and prospective stroke outcomes for 9,590 participants in the Atherosclerosis Risk in Communities (ARIC) study."
     - "Used unsupervised biclustering to identify participant groups with distinct clinical and protein profiles and compared their 10-year stroke risks in testing set."
     - "Developed a continuous protein risk score by combining scores from Cox models based on 20 and 40 protein principal components. Adding the score to clinical factors modestly improved 10-year stroke discrimination in five-fold cross-validation within ARIC."
 
 - title: "Deep Tensor Factorization for Differential Epigenomic Pattern Detection"
-  supervisor: "Supervised by Dr. Weiqiang Zhou, Bloomberg School of Public Health, JHU"
-  location: "Baltimore, MD, USA"
+  supervisors:
+    - name: Dr. Weiqiang Zhou
+      affiliation: BSPH, JHU
   dates: "Jan2026 - Sep2026"
   points:
     - "Modeled genome-wide Hi-Plex CUT&Tag profiles across ~3.86 million 800-bp genomic regions, 501 combinatorial chromatin regulatory factor pairs, and 2 control/treatment paires as a high-dimensional sparse epigenomic tensor."
@@ -27,24 +28,27 @@
     - "Developed a differential-analysis framework using learned latent representations and intermediate model weights to prioritize treatment-responsive genomic regions, and benchmarked the resulting rankings against differential PCA-derived differential components to identify reproducible chromatin-state changes."
 
 - title: "Spatiotemporal ML for Brain Transcriptomics (STW-MD, Briefings in Bioinformatics)"
-  supervisor: "Supervised by Dr. Shanjun Mao, School of Finance and Statistics, HNU"
-  location: "Hunan, China"
+  supervisors:
+    - name: Dr. Shanjun Mao
+      affiliation: School of Finance and Statistics, HNU
   dates: "May2022 - May2025"
   points:
     - "Addressed the challenge that brain gene-expression patterns vary jointly across anatomical regions and disease stages, obscuring Alzheimer’s disease-related signals when spatial and temporal heterogeneity are analyzed separately."
     - "Developed a two-stage framework combining spatiotemporal weighting and multistep decision-tree modeling; analyzed 18,431 genes across 19 brain regions and prioritized 197 stage- and 515 region-specific genes associated with developmental trajectories and Alzheimer’s disease. Published in Briefings in Bioinformatics."
 
 - title: "Single-cell Lineage Inference (RNA velocity, Quantitative Biology)"
-  supervisor: "Supervised by Dr. Shanjun Mao, School of Finance and Statistics, HNU"
-  location: "Hunan, China"
+  supervisors:
+    - name: Dr. Shanjun Mao
+      affiliation: School of Finance and Statistics, HNU
   dates: "May2022 - May2025"
   points:
     - "Investigated how directional transcriptional dynamics can reconstruct cell-state transitions and fate decisions from snapshot single-cell RNA-sequencing data."
     - "Applied RNA velocity with high-dimensional preprocessing, parameter tuning, and multi-omics integration to refine trajectory resolution and biological interpretation; contributed to a review of lineage-tracing methods published in Quantitative Biology."
 
 - title: "Brain-Computer Interfaces for EEG-to-Text and Sentiment Decoding"
-  supervisor: "Supervised by Dr. Lexin Li, School of Public Health, UCB"
-  location: "Berkeley, CA, USA"
+  supervisors:
+    - name: Dr. Lexin Li
+      affiliation: School of Public Health, UCB
   dates: "Jan2024 - Jul2024"
   points:
     - "Investigated how to translate noisy, noninvasive EEG signals into semantic text and affective labels for communication and cognitive-state decoding."
