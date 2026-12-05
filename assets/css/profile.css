@@ -17,7 +17,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font: 1.125rem/1.52 var(--serif);
+  font: 1rem/1.55 var(--serif);
   -webkit-font-smoothing: antialiased;
 }
 .sheet { width: min(63rem, 88%); margin-inline: auto; }
@@ -38,7 +38,7 @@ strong { font-weight: 700; }
   gap: 1rem;
 }
 .masthead { padding: 1.4rem 0 1.15rem; border-bottom: 1px solid var(--rule); }
-.signature { color: var(--ink); font: italic 1.55rem/1 var(--serif); letter-spacing: -.045em; text-decoration: none; }
+.signature { color: var(--ink); font: italic 1.125rem/1 var(--serif); letter-spacing: -.045em; text-decoration: none; }
 nav, .contact { display: flex; align-items: center; flex-wrap: wrap; }
 nav { column-gap: clamp(1rem, 2.4vw, 2rem); row-gap: .5rem; }
 nav a, footer, .contact a, .citation, .entries small {
@@ -54,9 +54,9 @@ nav a:hover { text-decoration: underline; }
   align-items: center;
   padding: clamp(2.6rem, 5.3vw, 4.8rem) 0;
 }
-h1 { font-size: 3rem; letter-spacing: -.04em; line-height: 1.02; }
-.position { margin-top: .45rem; color: var(--muted); font-size: clamp(1.15rem, 2vw, 1.5rem); font-style: italic; }
-.intro { max-width: 34em; margin-top: 1.35rem; font-size: clamp(1.15rem, 2.05vw, 1.42rem); line-height: 1.5; }
+h1 { font-size: 2rem; letter-spacing: -.04em; line-height: 1.02; }
+.position { margin-top: .45rem; color: var(--muted); font-size: 1rem; font-style: italic; }
+.intro { max-width: 34em; margin-top: 1.35rem; font-size: clamp(1rem, 1.5vw, 1.125rem); line-height: 1.5; }
 .contact { gap: 1.3rem; margin-top: 1.4rem; }
 .contact a { font-weight: 550; }
 .profile-note { justify-self: start; border-left: 1px solid var(--rule); padding-left: 1.25rem; }
@@ -68,7 +68,7 @@ h1 { font-size: 3rem; letter-spacing: -.04em; line-height: 1.02; }
 .chapter { border-top: 1px solid var(--ink); }
 .chapter + .chapter { margin-top: 2.5rem; }
 .chapter-heading { padding: 1.1rem 0 .15rem; }
-h2 { font-size: clamp(2rem, 3.8vw, 2.85rem); line-height: 1.12; letter-spacing: -.045em; }
+h2 { font-size: clamp(1.3125rem, 2.5vw, 1.5rem); line-height: 1.12; letter-spacing: -.045em; }
 
 .study, .publication, .record {
   display: grid;
@@ -88,10 +88,10 @@ h2 { font-size: clamp(2rem, 3.8vw, 2.85rem); line-height: 1.12; letter-spacing: 
 .study-note .record-label { margin-bottom: .65rem; }
 .supervisors { list-style: none; padding: 0; margin-top: .25rem; }
 .supervisors li + li { margin-top: .65rem; }
-.supervisors em { display: block; color: var(--ink); font: italic 1rem/1.35 var(--serif); }
+.supervisors em { display: block; color: var(--ink); font: italic .875rem/1.35 var(--serif); }
 .supervisors span { display: block; }
 figcaption { margin-top: .45rem; }
-h3 { font-size: clamp(1.4rem, 2.3vw, 1.7rem); line-height: 1.22; letter-spacing: -.025em; }
+h3 { font-size: clamp(1.125rem, 1.8vw, 1.25rem); line-height: 1.22; letter-spacing: -.025em; }
 .publication p, .record p + p, .record h3 + p { margin-top: .5rem; }
 .project-points { grid-area: points; padding-left: 1.1em; }
 .project-points li { padding-left: .12em; }
@@ -100,14 +100,14 @@ h3 { font-size: clamp(1.4rem, 2.3vw, 1.7rem); line-height: 1.22; letter-spacing:
 .citation, .entries small { color: var(--muted); }
 
 .publication-note { color: var(--muted); }
-.publication-note > span { display: block; font: 1.45rem/1.15 var(--serif); color: var(--ink); font-variant-numeric: oldstyle-nums; }
+.publication-note > span { display: block; font: 1.125rem/1.15 var(--serif); color: var(--ink); font-variant-numeric: oldstyle-nums; }
 .publication-note cite { display: block; margin-top: .2rem; font-size: 1rem; }
 .figure-link { display: block; width: 10.5rem; margin-top: .75rem; }
 .publication h3 a { color: inherit; text-decoration-color: #aaafa4; }
 .publication h3 a:hover { color: var(--teal); text-decoration-color: currentColor; }
 .authors { color: var(--muted); font-size: 1rem; }
 
-.record-label { color: var(--muted); font: italic 1.1rem/1.4 var(--serif); letter-spacing: normal; }
+.record-label { color: var(--muted); font: italic 1rem/1.4 var(--serif); letter-spacing: normal; }
 .record p > em:only-child { color: var(--muted); font-size: 1rem; }
 .record ul { margin: 0; padding: 0; list-style: none; }
 .record p + ul { margin-top: .85rem; }
@@ -116,7 +116,7 @@ h3 { font-size: clamp(1.4rem, 2.3vw, 1.7rem); line-height: 1.22; letter-spacing:
 footer { margin: 2.5rem 0 2rem; padding: 1rem 0; border-top: 1px solid var(--rule); color: var(--muted); }
 
 @media (max-width: 42rem) {
-  h1 { font-size: 2rem; }
+  h1 { font-size: 1.5rem; }
   .sheet { width: calc(100% - 2.6rem); }
   .masthead { align-items: center; }
   nav { gap: .65rem .85rem; }
