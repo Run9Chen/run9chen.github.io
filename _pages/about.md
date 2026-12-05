@@ -54,7 +54,11 @@ redirect_from:
 <section class="chapter" id="publications" aria-labelledby="publications-heading">
   <div class="chapter-heading"><h2 id="publications-heading">Publications</h2></div>
   <article class="publication">
-    <div class="publication-note"><span>2025</span><cite>Quantitative Biology</cite></div>
+    <figure class="publication-note">
+      <span>2025</span><cite>Quantitative Biology</cite>
+      <a class="figure-link" href="{{ '/images/cell-lineage-tracing-figure-1.jpg' | relative_url }}" aria-label="View the full-size cell lineage tracing workflow figure"><img loading="lazy" width="2128" height="1201" src="{{ '/images/cell-lineage-tracing-figure-1.jpg' | relative_url }}" alt="Workflow of computational cell lineage tracing: cell labeling, data collection, trajectory inference, and lineage reconstruction and visualization."></a>
+      <figcaption>Cell lineage tracing workflow · Wiley</figcaption>
+    </figure>
     <div>
       <h3><a href="https://doi.org/10.1002/qub2.70006">Cell lineage tracing: Methods, applications, and challenges</a></h3>
       <p class="authors">Shanjun Mao, Chenyang Zhang, <strong>Runjiu Chen</strong>, Shan Tang, Xiaodan Fan, Jie Hu.</p>
