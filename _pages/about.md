@@ -10,7 +10,7 @@ redirect_from:
 
 <section class="profile" id="about-me" aria-labelledby="profile-name">
   <div>
-    <h1 id="profile-name">{{ site.author.name }}</h1>
+    <h1 id="profile-name">Runjiu “Clay” Chen</h1>
     <p class="position">ScM student in Epidemiology</p>
     <p class="intro">I study how genetic associations with body size differ across traits and between women and men, and whether measuring proteins in blood can help predict stroke.</p>
     <div class="contact" aria-label="Contact and profiles">
