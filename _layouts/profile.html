@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     {% include seo.html %}
     <meta name="description" content="{{ page.excerpt | escape }}">
-    <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
+    {% include site-icons.html %}
     <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}">
   </head>
   <body>
